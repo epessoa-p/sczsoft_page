@@ -45,6 +45,6 @@ python -m http.server 8000
 - **Colores**: variables CSS en `:root` (`css/styles.css`).
 - **Logo**: reemplaza `assets/logo.svg` (mantén el `viewBox` para conservar proporciones).
 - **Textos, servicios, proyectos**: edita directamente en `index.html`.
-- **Datos de contacto / redes**: busca `contacto@sczsoft.com`, teléfono y enlaces en el footer.
+- **Datos de contacto / redes**: busca `epessoa@sczsoft.net`, teléfono y enlaces en el footer.
 - **Formulario**: actualmente valida y muestra confirmación en el cliente. Para enviar correos,
   conecta el `submit` en `js/main.js` a tu backend, Formspree, o similar.

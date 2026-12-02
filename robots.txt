@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sczsoft.com/sitemap.xml
+Sitemap: https://sczsoft.net/sitemap.xml
